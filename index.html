@@ -1,0 +1,1702 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#02030c">
+<title>An exclusive night | Highness Evening</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Faster+One&family=Exo+2:ital,wght@1,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+
+<style>
+:root{
+  --bg:#050713;
+  --surface:#0b1022;
+  --surface-light:#111a32;
+  --blue:#4268ff;
+  --blue-light:#9bb4ff;
+  --silver:#e8edff;
+  --text:#f5f7ff;
+  --mute:#a7b0c9;
+  --line:rgba(157,177,255,.16);
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:
+    radial-gradient(ellipse at 50% -15%,#14245b 0%,transparent 48%),
+    var(--bg);
+  color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  line-height:1.7;
+}
+
+a{
+  text-decoration:none;
+}
+
+.wrap{
+  width:min(1100px,calc(100% - 44px));
+  margin:auto;
+}
+
+/* NAVIGATION */
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+  padding:24px 0;
+}
+
+.brand{
+  font-family:'Faster One',sans-serif;
+  font-size:1.2rem;
+  font-weight:400;
+  color:var(--silver);
+  letter-spacing:.02em;
+}
+
+/* BUTTONS */
+
+.btn{
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+  padding:14px 27px;
+  border-radius:5px;
+  border:1px solid rgba(160,185,255,.65);
+  background:linear-gradient(135deg,#5578ff,#263fbd);
+  color:#fff;
+  font:700 .82rem 'DM Sans',sans-serif;
+  letter-spacing:.09em;
+  box-shadow:0 8px 28px rgba(40,76,255,.2);
+  transition:all .3s ease;
+}
+
+.btn:hover{
+  transform:translateY(-3px);
+  background:#e9eeff;
+  color:#101b48;
+  box-shadow:0 12px 35px rgba(70,105,255,.28);
+}
+
+.ghost{
+  background:rgba(5,8,22,.5);
+  backdrop-filter:blur(12px);
+  box-shadow:none;
+}
+
+/* HERO */
+
+.hero{
+  position:relative;
+  min-height:94vh;
+  min-height:94svh;
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+  isolation:isolate;
+  text-align:center;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(3,6,18,.62) 0%,
+      rgba(3,6,18,.35) 35%,
+      rgba(3,6,18,.78) 72%,
+      var(--bg) 100%
+    ),
+    url('hero.jpg') center center/cover no-repeat;
+}
+
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:
+    radial-gradient(
+      ellipse at center 45%,
+      transparent 0%,
+      rgba(2,4,15,.35) 65%,
+      rgba(2,4,15,.65) 100%
+    );
+  pointer-events:none;
+}
+
+.hero nav{
+  position:relative;
+  z-index:2;
+}
+
+.hero-content{
+  position:relative;
+  z-index:1;
+  margin:auto;
+  padding:65px 0 100px;
+}
+
+.hero h1{
+  font-family:'Faster One',sans-serif;
+  font-weight:400;
+  font-size:clamp(3.2rem,10vw,7.2rem);
+  line-height:1.12;
+  max-width:13ch;
+  margin:18px auto;
+  color:#f0f3ff;
+  text-shadow:0 8px 35px rgba(0,0,0,.5);
+}
+
+.hero .tag{
+  color:#c4d1ff;
+  font-size:.78rem;
+  font-weight:700;
+  letter-spacing:.35em;
+  margin:24px 0 12px;
+}
+
+.hero-description{
+  max-width:550px;
+  margin:0 auto 24px;
+  color:#e0e5f5;
+  font-size:1rem;
+}
+
+.hero-meta{
+  color:#c1c9df;
+  font-size:.85rem;
+  line-height:2;
+  margin:24px 0 30px;
+}
+
+.hero-meta span{
+  display:inline-block;
+  margin:0 8px;
+}
+
+/* GENERAL SECTIONS */
+
+section{
+  padding:85px 0;
+  border-bottom:1px solid var(--line);
+}
+
+h2,h3{
+  font-family:'Exo 2',sans-serif;
+  font-style:italic;
+  font-weight:800;
+  text-transform:uppercase;
+  letter-spacing:.035em;
+  line-height:1.2;
+}
+
+h2{
+  font-size:clamp(1.8rem,4vw,2.8rem);
+  margin-bottom:16px;
+}
+
+.mute{
+  color:var(--mute);
+}
+
+/* CARDS */
+
+.card{
+  position:relative;
+  padding:28px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:
+    linear-gradient(145deg,rgba(22,34,72,.65),rgba(7,11,27,.9));
+  box-shadow:0 18px 45px rgba(0,0,0,.18);
+  transition:transform .3s ease,border-color .3s ease;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  border-color:rgba(130,160,255,.45);
+}
+
+.grid{
+  display:grid;
+  gap:20px;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+}
+
+/* NUMBERS */
+
+.num{
+  font-family:'Faster One',sans-serif;
+  font-size:3.4rem;
+  color:var(--silver);
+  text-shadow:0 5px 25px rgba(70,105,255,.25);
+}
+
+/* FLYER PRESENTATION */
+
+.flyer-section{
+  text-align:center;
+}
+
+.flyer-intro{
+  max-width:580px;
+  margin:0 auto 35px;
+}
+
+.flyer-frame{
+  width:min(460px,100%);
+  margin:0 auto;
+  padding:10px;
+  border:1px solid rgba(157,177,255,.3);
+  border-radius:14px;
+  background:linear-gradient(145deg,#182344,#070b19);
+  box-shadow:
+    0 25px 70px rgba(0,0,0,.45),
+    0 0 35px rgba(50,85,255,.12);
+}
+
+.flyer{
+  display:block;
+  width:100%;
+  height:auto;
+  border-radius:7px;
+}
+
+.flyer-caption{
+  margin-top:18px;
+  color:var(--mute);
+  font-size:.78rem;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
+
+
+.faq-section{
+  padding:85px 0;
+}
+
+.faq-heading{
+  text-align:center;
+  max-width:620px;
+  margin:0 auto 35px;
+}
+
+.faq-heading .tag{
+  color:var(--blue-light);
+  font-size:.7rem;
+  font-weight:700;
+  letter-spacing:.25em;
+}
+
+.faq-list{
+  max-width:760px;
+  margin:auto;
+  display:grid;
+  gap:12px;
+}
+
+.faq-item{
+  padding:0 20px;
+  border:1px solid var(--line);
+  border-radius:9px;
+  background:linear-gradient(
+    145deg,
+    rgba(22,34,72,.5),
+    rgba(7,11,27,.9)
+  );
+  transition:border-color .25s ease;
+}
+
+.faq-item[open]{
+  border-color:rgba(130,160,255,.5);
+}
+
+.faq-item summary{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  padding:19px 0;
+  list-style:none;
+  cursor:pointer;
+  color:var(--silver);
+  font-size:.9rem;
+  font-weight:700;
+}
+
+.faq-item summary::-webkit-details-marker{
+  display:none;
+}
+
+.faq-item summary i{
+  flex-shrink:0;
+  color:var(--blue-light);
+  font-size:.8rem;
+  transition:transform .25s ease;
+}
+
+.faq-item[open] summary i{
+  transform:rotate(45deg);
+}
+
+.faq-item p{
+  margin:0;
+  padding:0 25px 20px 0;
+  color:var(--mute);
+  font-size:.84rem;
+  line-height:1.8;
+}
+
+.faq-contact{
+  text-align:center;
+  margin-top:35px;
+}
+
+.faq-contact p{
+  color:var(--mute);
+  margin-bottom:15px;
+  font-size:.9rem;
+}
+
+@media(max-width:600px){
+  .faq-section{
+    padding:60px 0;
+  }
+
+  .faq-item{
+    padding:0 15px;
+  }
+
+  .faq-item summary{
+    font-size:.83rem;
+  }
+
+  .faq-item p{
+    font-size:.79rem;
+  }
+}
+
+
+.rules-footer{
+  position:relative;
+  min-height:380px;
+  max-width:850px;
+  margin:45px auto 0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  isolation:isolate;
+  border:1px solid var(--line);
+  border-radius:14px;
+  text-align:center;
+  background:#080b18;
+}
+
+.rules-footer-image{
+  position:absolute;
+  inset:0;
+  z-index:-2;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 35%;
+}
+
+.rules-footer-overlay{
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:linear-gradient(
+    180deg,
+    rgba(3,5,15,.3),
+    rgba(3,5,15,.78) 45%,
+    rgba(3,5,15,.96)
+  );
+}
+
+.rules-footer-content{
+  position:relative;
+  max-width:570px;
+  padding:55px 25px;
+}
+
+.rules-footer-content .tag{
+  color:var(--blue-light);
+  font-size:.7rem;
+  font-weight:700;
+  letter-spacing:.25em;
+  margin-bottom:15px;
+}
+
+.rules-footer-content h3{
+  color:#fff;
+  font-size:clamp(1.7rem,5vw,2.5rem);
+  line-height:1.3;
+  margin:0 0 14px;
+}
+
+.rules-footer-content p:not(.tag){
+  color:#d4d9e9;
+  font-size:.88rem;
+  line-height:1.8;
+  margin-bottom:24px;
+}
+
+@media(max-width:600px){
+  .rules-footer{
+    min-height:360px;
+  }
+
+  .rules-footer-content{
+    padding:45px 20px;
+  }
+}
+
+
+/* FAQ */
+
+details{
+  padding:19px 0;
+  border-bottom:1px solid var(--line);
+}
+
+summary{
+  cursor:pointer;
+  font-weight:700;
+  color:var(--silver);
+}
+
+details p{
+  color:var(--mute);
+}
+
+/* FOOTER / NOTIFICATIONS */
+
+#toast{
+  position:fixed;
+  left:20px;
+  right:20px;
+  bottom:20px;
+  max-width:420px;
+  margin:auto;
+  z-index:20;
+  background:#111b3a;
+  border:1px solid var(--line);
+  border-left:3px solid var(--blue);
+  border-radius:8px;
+  padding:14px;
+  box-shadow:0 15px 40px #0008;
+}
+
+:focus-visible{
+  outline:2px solid var(--blue-light);
+  outline-offset:4px;
+}
+
+
+
+.slots-heading{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.slots-heading .tag{
+  color:var(--blue-light);
+  font-size:.7rem;
+  font-weight:700;
+  letter-spacing:.25em;
+}
+
+.slots-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+  max-width:560px;
+  margin:0 auto;
+}
+
+.slot-card{
+  text-align:center;
+  padding:22px 12px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:linear-gradient(
+    145deg,
+    rgba(22,34,72,.7),
+    rgba(7,11,27,.95)
+  );
+  box-shadow:0 12px 30px rgba(0,0,0,.2);
+}
+
+.slot-icon{
+  width:42px;
+  height:42px;
+  display:grid;
+  place-items:center;
+  margin:0 auto 10px;
+  border:1px solid rgba(155,180,255,.3);
+  border-radius:50%;
+  color:var(--blue-light);
+  background:rgba(66,104,255,.1);
+  font-size:1rem;
+}
+
+.slot-card .num{
+  font-size:2.8rem;
+  line-height:1.2;
+  margin:5px 0;
+}
+
+.slot-card h3{
+  margin:5px 0;
+  font-size:.95rem;
+  color:var(--silver);
+}
+
+.slot-card p{
+  margin:0;
+  color:var(--mute);
+  font-size:.75rem;
+}
+
+@media(max-width:600px){
+  .slots-grid{
+    gap:10px;
+  }
+
+  .slot-card{
+    padding:18px 8px;
+  }
+
+  .slot-card .num{
+    font-size:2.3rem;
+  }
+}
+
+
+.privileges-heading{
+  text-align:center;
+  margin-bottom:35px;
+}
+
+.privileges-heading .tag{
+  color:var(--blue-light);
+  font-size:.72rem;
+  letter-spacing:.25em;
+  font-weight:700;
+}
+
+.privileges-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+  max-width:850px;
+  margin:auto;
+}
+
+.privilege-card{
+  position:relative;
+  min-width:0;
+  height:245px;
+  overflow:hidden;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:var(--surface);
+  box-shadow:0 15px 35px rgba(0,0,0,.25);
+  isolation:isolate;
+}
+
+.privilege-card img{
+  position:absolute;
+  inset:0;
+  z-index:-2;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .5s ease;
+}
+
+.privilege-card::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:linear-gradient(
+    180deg,
+    rgba(3,6,18,.05) 5%,
+    rgba(3,6,18,.35) 40%,
+    rgba(3,6,18,.96) 100%
+  );
+}
+
+.privilege-card:hover img{
+  transform:scale(1.06);
+}
+
+.privilege-content{
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  padding:20px;
+}
+
+.privilege-content h3{
+  font-size:1.05rem;
+  margin:0 0 6px;
+  color:#fff;
+}
+
+.privilege-content p{
+  margin:0;
+  color:#c4cce0;
+  font-size:.82rem;
+  line-height:1.5;
+}
+
+
+.about-section{
+  padding:85px 0;
+}
+
+.about-layout{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:55px;
+}
+
+.about-image{
+  position:relative;
+  height:520px;
+  overflow:hidden;
+  border-radius:12px;
+  border:1px solid var(--line);
+  background:var(--surface);
+  box-shadow:0 25px 60px rgba(0,0,0,.35);
+}
+
+.about-image img{
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  object-position:center;
+}
+
+.image-caption{
+  position:absolute;
+  bottom:0;
+  left:0;
+  right:0;
+  padding:35px 20px 18px;
+  background:linear-gradient(transparent,rgba(3,6,18,.85));
+}
+
+.image-caption span{
+  color:#fff;
+  font-size:.68rem;
+  letter-spacing:.2em;
+  font-weight:700;
+}
+
+.about-content .tag{
+  color:var(--blue-light);
+  font-size:.7rem;
+  font-weight:700;
+  letter-spacing:.22em;
+  margin-bottom:12px;
+}
+
+.about-content h2{
+  margin:0 0 22px;
+}
+
+.about-content>p:not(.tag){
+  color:var(--mute);
+  font-size:.94rem;
+  line-height:1.85;
+  margin-bottom:15px;
+}
+
+.about-note{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin:25px 0;
+  padding:14px;
+  border-left:2px solid var(--blue);
+  background:rgba(66,104,255,.07);
+  color:var(--silver);
+  font-size:.82rem;
+}
+
+.about-note i{
+  color:var(--blue-light);
+}
+
+@media(max-width:700px){
+  .about-section{
+    padding:60px 0;
+  }
+
+  .about-layout{
+    grid-template-columns:1fr;
+    gap:30px;
+  }
+
+  .about-image{
+    height:390px;
+  }
+
+  .about-content h2{
+    font-size:2rem;
+  }
+
+  .about-content>p:not(.tag){
+    font-size:.88rem;
+  }
+}
+
+
+@media(max-width:600px){
+  .privileges-grid{
+    gap:12px;
+  }
+
+  .privilege-card{
+    height:190px;
+    border-radius:9px;
+  }
+
+  .privilege-content{
+    padding:12px;
+  }
+
+  .privilege-content h3{
+    font-size:.88rem;
+  }
+
+  .privilege-content p{
+    font-size:.72rem;
+  }
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+  .wrap{
+    width:calc(100% - 34px);
+  }
+
+  .hero{
+    min-height:88vh;
+    min-height:88svh;
+    background-position:center;
+  }
+
+  .hero-content{
+    padding:50px 0 75px;
+  }
+
+  .hero h1{
+    font-size:clamp(3rem,13vw,4.7rem);
+  }
+
+  .hero .tag{
+    font-size:.68rem;
+    letter-spacing:.22em;
+  }
+
+  .hero-description{
+    font-size:.92rem;
+  }
+
+  section{
+    padding:65px 0;
+  }
+
+  .card{
+    padding:22px;
+  }
+
+  .flyer-frame{
+    padding:7px;
+  }
+
+  nav{
+    padding:18px 0;
+  }
+
+  .brand{
+    font-size:1rem;
+  }
+
+  nav .btn{
+    padding:11px 15px;
+    font-size:.7rem;
+  }
+}
+
+
+.rules-section{
+  padding:85px 0;
+}
+
+.rules-heading{
+  text-align:center;
+  max-width:620px;
+  margin:0 auto 35px;
+}
+
+.rules-heading .tag{
+  color:var(--blue-light);
+  font-size:.7rem;
+  font-weight:700;
+  letter-spacing:.25em;
+}
+
+.rules-intro{
+  display:flex;
+  align-items:flex-start;
+  gap:14px;
+  max-width:850px;
+  margin:0 auto 25px;
+  padding:18px 20px;
+  background:rgba(66,104,255,.08);
+  border:1px solid var(--line);
+  border-radius:10px;
+}
+
+.rules-intro i{
+  color:var(--blue-light);
+  margin-top:5px;
+}
+
+.rules-intro p{
+  margin:0;
+  color:var(--mute);
+  font-size:.88rem;
+  line-height:1.7;
+}
+
+.rules-intro strong{
+  color:var(--silver);
+}
+
+.rules-list{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+  max-width:850px;
+  margin:auto;
+}
+
+.rule-item{
+  display:flex;
+  align-items:flex-start;
+  gap:14px;
+  padding:19px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:linear-gradient(
+    145deg,
+    rgba(22,34,72,.55),
+    rgba(7,11,27,.85)
+  );
+}
+
+.rule-icon{
+  flex-shrink:0;
+  width:38px;
+  height:38px;
+  display:grid;
+  place-items:center;
+  border-radius:9px;
+  color:var(--blue-light);
+  background:rgba(66,104,255,.12);
+  border:1px solid rgba(155,180,255,.18);
+}
+
+.rule-item h3{
+  font-size:.88rem;
+  margin:2px 0 7px;
+  color:var(--silver);
+}
+
+.rule-item p{
+  font-size:.79rem;
+  line-height:1.65;
+  color:var(--mute);
+  margin:0;
+}
+
+.rules-footer{
+  text-align:center;
+  margin:35px auto 0;
+  padding:25px 15px;
+  border-top:1px solid var(--line);
+}
+
+.rules-footer h3{
+  font-size:1.15rem;
+  color:var(--silver);
+}
+
+.rules-footer p{
+  color:var(--mute);
+  font-size:.83rem;
+}
+
+@media(max-width:650px){
+  .rules-section{
+    padding:60px 0;
+  }
+
+  .rules-list{
+    grid-template-columns:1fr;
+    gap:11px;
+  }
+
+  .rule-item{
+    padding:16px;
+  }
+
+  .rules-intro{
+    padding:15px;
+  }
+}
+
+
+.contact-section{
+  padding:85px 0;
+}
+
+.contact-heading{
+  text-align:center;
+  max-width:600px;
+  margin:0 auto 35px;
+}
+
+.contact-heading .tag{
+  color:var(--blue-light);
+  font-size:.7rem;
+  font-weight:700;
+  letter-spacing:.25em;
+}
+
+.contact-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:15px;
+  max-width:900px;
+  margin:auto;
+}
+
+.contact-card{
+  display:block;
+  min-width:0;
+  padding:25px 17px;
+  text-align:center;
+  border:1px solid var(--line);
+  border-radius:11px;
+  background:linear-gradient(
+    145deg,
+    rgba(22,34,72,.6),
+    rgba(7,11,27,.95)
+  );
+  transition:.3s ease;
+}
+
+.contact-card:hover{
+  transform:translateY(-5px);
+  border-color:rgba(130,160,255,.5);
+  background:var(--surface-light);
+}
+
+.contact-icon{
+  width:46px;
+  height:46px;
+  display:grid;
+  place-items:center;
+  margin:0 auto 13px;
+  border:1px solid rgba(155,180,255,.25);
+  border-radius:50%;
+  background:rgba(66,104,255,.1);
+  color:var(--blue-light);
+  font-size:1.15rem;
+}
+
+.contact-card h3{
+  color:var(--silver);
+  font-size:.95rem;
+  margin:0 0 7px;
+}
+
+.contact-card p{
+  color:var(--mute);
+  font-size:.78rem;
+  overflow-wrap:anywhere;
+  margin:0 0 12px;
+}
+
+.contact-card span{
+  color:var(--blue-light);
+  font-size:.7rem;
+  font-weight:700;
+}
+
+.contact-cta{
+  text-align:center;
+  margin:45px auto 0;
+  padding:30px 15px;
+  border-top:1px solid var(--line);
+}
+
+.contact-cta h3{
+  color:var(--silver);
+  font-size:1.2rem;
+}
+
+.contact-cta p{
+  color:var(--mute);
+  font-size:.85rem;
+  margin-bottom:20px;
+}
+
+@media(max-width:650px){
+  .contact-section{
+    padding:60px 0;
+  }
+
+  .contact-grid{
+    grid-template-columns:1fr;
+    max-width:420px;
+  }
+
+  .contact-card{
+    display:grid;
+    grid-template-columns:48px 1fr;
+    column-gap:14px;
+    text-align:left;
+    align-items:center;
+    padding:16px;
+  }
+
+  .contact-icon{
+    grid-row:1 / 4;
+    margin:0;
+  }
+
+  .contact-card h3,
+  .contact-card p,
+  .contact-card span{
+    margin:0;
+  }
+}
+
+
+
+@media(prefers-reduced-motion:reduce){
+  *,
+  *::before,
+  *::after{
+    transition:none!important;
+    scroll-behavior:auto!important;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+
+<header class="hero">
+
+  <nav class="wrap">
+    <a class="brand" href="index.html">Highness Evening</a>
+    <a class="btn ghost" href="registration.html">
+      Book your slot
+    </a>
+  </nav>
+
+  <div class="wrap hero-content">
+
+    <p class="tag">HIGHNESS &nbsp;|&nbsp; DANCE &nbsp;|&nbsp; DATE</p>
+
+    <h1>Your night,<br>elevated.</h1>
+
+    <p class="hero-description">
+      An exclusive gathering created for elevated vibes,
+      great company, music, dancing and unforgettable moments.
+    </p>
+
+    <div class="hero-meta">
+      <span>DATE: UNDISCLOSED</span>
+      <span>•</span>
+      <span>LOCATION: UNDISCLOSED</span>
+    </div>
+
+    <a class="btn" href="registration.html">
+      RESERVE YOUR PLACE
+    </a>
+
+  </div>
+
+</header>
+
+
+<main class="wrap">
+
+
+<section class="privileges">
+  <div class="wrap">
+
+    <div class="privileges-heading">
+      <p class="tag">THE EXPERIENCE</p>
+      <h2>The evening’s privileges</h2>
+      <p class="mute">More than a night out. An experience to remember.</p>
+    </div>
+
+    <div class="privileges-grid">
+
+      <div class="privilege-card">
+        <img src="hero.jpg" alt="Drinks and refreshments">
+        <div class="privilege-content">
+          <h3>Free drinks for ladies</h3>
+          <p>Enjoy your drinks, responsibly.</p>
+        </div>
+      </div>
+
+      <div class="privilege-card">
+        <img src="lounge.jpg" alt="Luxury lounge">
+        <div class="privilege-content">
+          <h3>Lounge or ride</h3>
+          <p>If you've had too much, we've got you covered.</p>
+        </div>
+      </div>
+
+      <div class="privilege-card">
+        <img src="dancing.jpg" alt="Music and dancing">
+        <div class="privilege-content">
+          <h3>Music, dancing and company</h3>
+          <p>Good music, great people and unforgettable moments.</p>
+        </div>
+      </div>
+
+      <div class="privilege-card">
+        <img src="games.jpg" alt="Friends enjoying party games">
+        <div class="privilege-content">
+          <h3>Highness Games</h3>
+          <p>Fun challenges, playful moments and exciting interactions.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  
+  <h5>All this privileges are available once you abibe to the rules and regulations</h5>
+</section>
+
+
+
+<section class="slots-section">
+  <div class="wrap">
+
+    <div class="slots-heading">
+      <p class="tag">LIMITED AVAILABILITY</p>
+      <h2>25 places only</h2>
+      <p class="mute">Secure your place before all slots are taken.</p>
+    </div>
+
+    <div class="slots-grid">
+
+      <div class="slot-card">
+        <div class="slot-icon">
+          <i class="fa-solid fa-person-dress"></i>
+        </div>
+
+        <div class="num" id="l">15</div>
+
+        <h3>Ladies</h3>
+        <p>Slots remaining</p>
+      </div>
+
+      <div class="slot-card">
+        <div class="slot-icon">
+          <i class="fa-solid fa-person"></i>
+        </div>
+
+        <div class="num" id="g">10</div>
+
+        <h3>Guys</h3>
+        <p>Slots remaining</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+<section class="about-section">
+  <div class="wrap about-layout">
+
+    <div class="about-image">
+      <img
+        src="IMG_2664.jpeg"
+        alt="A guest enjoying the Highness Evening experience"
+      >
+      <div class="image-caption">
+        <span>THE HIGHNESS EXPERIENCE</span>
+      </div>
+    </div>
+
+    <div class="about-content">
+      <p class="tag">BEYOND AN ORDINARY NIGHT</p>
+
+      <h2>About Highness Evening</h2>
+
+      <p>
+        Highness Evening is an exclusive private gathering
+        designed for adults who appreciate good music,
+        great company, confidence and unforgettable vibes.
+      </p>
+
+      <p>
+        It's a space to unwind, meet interesting people,
+        enjoy refreshing drinks, dance, laugh and experience
+        something a little different from the usual night out.
+      </p>
+
+      <p>
+        From exciting Highness Games and spontaneous
+        interactions to carefully curated music and a
+        welcoming atmosphere, every part of the evening
+        is designed to make the experience memorable.
+      </p>
+
+      <p>
+        We keep the guest list intentionally limited to
+        25 people, creating a more intimate setting where
+        everyone has room to connect and enjoy themselves.
+      </p>
+
+      <div class="about-note">
+        <i class="fa-solid fa-star"></i>
+        <span>Limited guests. Elevated vibes. Memorable moments.</span>
+      </div>
+
+      <a href="registration.html" class="btn">
+        BE PART OF THE EXPERIENCE
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="rules-section">
+  <div class="wrap">
+
+    <div class="rules-heading">
+      <p class="tag">BEFORE YOU JOIN US</p>
+      <h2>House Rules</h2>
+      <p class="mute">
+        A few ground rules to keep the evening fun,
+        respectful and unforgettable.
+      </p>
+    </div>
+
+    <div class="rules-intro">
+      <i class="fa-solid fa-circle-info"></i>
+      <p>
+        Highness Evening is a private social experience
+        for adults aged <strong>19 and above</strong>.
+        Come with an open mind, good energy and a readiness
+        to enjoy yourself. This is strictly not a family party.
+      </p>
+    </div>
+
+    <div class="rules-list">
+
+      <div class="rule-item">
+        <span class="rule-icon">
+          <i class="fa-solid fa-id-card"></i>
+        </span>
+        <div>
+          <h3>19+ Only</h3>
+          <p>
+            This is an adults-only gathering. Guests must
+            be at least 19 years old.
+          </p>
+        </div>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-icon">
+          <i class="fa-solid fa-people-group"></i>
+        </span>
+        <div>
+          <h3>Not a Family Party 😹</h3>
+          <p>
+            Please don't turn up with your blood sister
+            expecting a family get-together. Come ready
+            for a grown-up social experience.
+          </p>
+        </div>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-icon">
+          <i class="fa-solid fa-lock"></i>
+        </span>
+        <div>
+          <h3>What Happens Here, Stays Here</h3>
+          <p>
+            Respect everyone's privacy. Don't share
+            personal stories, pictures or videos from
+            the evening without permission.
+          </p>
+        </div>
+      </div>
+
+  
+
+      <div class="rule-item">
+        <span class="rule-icon">
+          <i class="fa-solid fa-face-laugh-beam"></i>
+        </span>
+        <div>
+          <h3>No Dull Moments</h3>
+          <p>
+            Leave the unnecessary seriousness at home.
+            Come ready for laughter, games, music,
+            dancing and positive energy.
+          </p>
+        </div>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-icon">
+          <i class="fa-solid fa-heart"></i>
+        </span>
+        <div>
+          <h3>Dance, Connect and Have Fun</h3>
+          <p>
+            Everyone is welcome to approach anyone
+            for a dance, but always respect their
+            response. Mutual interest and consent matter.
+          </p>
+        </div>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-icon">
+          <i class="fa-solid fa-ban"></i>
+        </span>
+        <div>
+          <h3>Leave the Drama Outside</h3>
+          <p>
+            No fighting, harassment, unwanted advances
+            or unnecessary disruption. Respect other guests.
+          </p>
+        </div>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-icon">
+          <i class="fa-solid fa-shield-halved"></i>
+        </span>
+        <div>
+          <h3>Respect Management</h3>
+          <p>
+            Follow reasonable instructions from the
+            organisers and security team. Anyone who
+            threatens the safety of others may be asked
+            to leave.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    
+<div class="rules-footer">
+
+  <img
+    src="IMG_2665.jpeg"
+    alt="Highness Evening nightlife experience"
+    class="rules-footer-image"
+  >
+
+  <div class="rules-footer-overlay"></div>
+
+  <div class="rules-footer-content">
+    <p class="tag">THE NIGHT IS YOURS</p>
+
+    <h3>Come for the vibes.<br>Stay for the memories.</h3>
+
+    <p>
+      Good music. Great company. Unforgettable moments.
+      Let's make it a night worth remembering.
+    </p>
+
+    <a href="registration.html" class="btn">
+      RESERVE YOUR PLACE
+    </a>
+  </div>
+
+</div>
+
+
+  </div>
+</section>
+
+
+
+<section class="faq-section">
+  <div class="wrap">
+
+    <div class="faq-heading">
+      <p class="tag">GOOD TO KNOW</p>
+      <h2>Frequently Asked Questions</h2>
+      <p class="mute">
+        Everything you may want to know before joining the experience.
+      </p>
+    </div>
+
+    <div class="faq-list">
+
+      <details class="faq-item">
+        <summary>
+          <span>How is my booking confirmed?</span>
+          <i class="fa-solid fa-plus"></i>
+        </summary>
+        <p>
+          Booking is automatic. Once you successfully submit
+          your registration, your slot is confirmed and a unique
+          booking ID will be displayed on your screen.
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span>Where and when is Highness Evening?</span>
+          <i class="fa-solid fa-plus"></i>
+        </summary>
+        <p>
+          The date and venue are currently undisclosed.
+          Confirmed guests will receive the necessary event
+          information through the contact details provided
+          during registration.
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span>Can I book a slot for my friend?</span>
+          <i class="fa-solid fa-plus"></i>
+        </summary>
+        <p>
+          Every guest must register individually using their
+          correct personal details and active phone numbers.
+          This helps us manage the guest list properly.
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span>Who is eligible to attend?</span>
+          <i class="fa-solid fa-plus"></i>
+        </summary>
+        <p>
+          Highness Evening is strictly for adults aged 19 and
+          above. All guests are expected to read and respect
+          the house rules before registering.
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span>How many people can attend?</span>
+          <i class="fa-solid fa-plus"></i>
+        </summary>
+        <p>
+          We have only 25 available places: 15 ladies and
+          10 guys. Once a category is full, new bookings
+          for that category will close.
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span>What should I expect at the event?</span>
+          <i class="fa-solid fa-plus"></i>
+        </summary>
+        <p>
+          Expect good music, dancing, social interactions,
+          Highness Games, drinks and an intimate atmosphere
+          filled with fun and positive energy.
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span>Can I cancel or transfer my booking?</span>
+          <i class="fa-solid fa-plus"></i>
+        </summary>
+        <p>
+          Please contact the organisers directly if you can
+          no longer attend. Do not transfer your booking to
+          another person without management approval.
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span>Is drinking compulsory?</span>
+          <i class="fa-solid fa-plus"></i>
+        </summary>
+        <p>
+          Yes that's why we are here please
+        </p>
+      </details>
+
+    </div>
+
+    <div class="faq-contact">
+      <p>Still have a question?</p>
+      <a href="registration.html" class="btn">
+        RESERVE YOUR PLACE
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="contact-section">
+  <div class="wrap">
+
+    <div class="contact-heading">
+      <p class="tag">WE'RE HERE FOR YOU</p>
+      <h2>Get in Touch</h2>
+      <p class="mute">
+        Have a question about Highness Evening?
+        Reach out to the organisers.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+
+      <a class="contact-card"
+         href="https://wa.me/2349064741984"
+         target="_blank"
+         rel="noopener">
+
+        <div class="contact-icon">
+          <i class="fa-brands fa-whatsapp"></i>
+        </div>
+
+        <h3>WhatsApp</h3>
+        <p>09064741984</p>
+        <span>Chat with us <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+      </a>
+
+      <a class="contact-card" href="tel:+2348169941984">
+
+        <div class="contact-icon">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+
+        <h3>Phone</h3>
+        <p>08169941984</p>
+        <span>Call the organisers <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+      </a>
+
+      <a class="contact-card"
+         href="mailto:contact@hoblemercytech.dev">
+
+        <div class="contact-icon">
+          <i class="fa-solid fa-envelope"></i>
+        </div>
+
+        <h3>Email</h3>
+        <p>contact@hoblemercytech.dev</p>
+        <span>Send an email <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+      </a>
+
+    </div>
+
+    <div class="contact-cta">
+      <h3>Ready for an elevated experience?</h3>
+      <p>Limited places. Make your reservation today.</p>
+
+      <a class="btn" href="registration.html">
+        BOOK YOUR SLOT
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+</main>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+
+<script>
+const SUPABASE_URL='https://iizllrqctsfcfsucobvq.supabase.co';
+const SUPABASE_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlpemxscnFjdHNmY2ZzdWNvYnZxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzExNDk0MDksImV4cCI6MjA4NjcyNTQwOX0.5mRiSpzZVnlO-TboPuHyZ7eQUp0Vyg_zxwQrBjuWXZg';
+
+const ready=SUPABASE_URL.startsWith('http');
+const db=ready
+? supabase.createClient(SUPABASE_URL,SUPABASE_KEY)
+: null;
+
+const $=s=>document.querySelector(s);
+
+async function slots(){
+  if(!db)return;
+
+  const {data,error}=await db.rpc('get_slots');
+
+  if(error){
+    console.error('Slot loading error:',error);
+    return;
+  }
+
+  if(data){
+    $('#l').textContent=data.lady;
+    $('#g').textContent=data.guy;
+  }
+}
+
+slots();
+setInterval(slots,15000);
+</script>
+
+</body>
+</html>
